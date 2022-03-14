@@ -2,7 +2,6 @@
 
 # Sesión 7: Peticiones AJAX
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: 
 * **Objetivos de la sesión**:
   * Aprender a hacer peticiones ligeras con AJAX usando JSON
 
