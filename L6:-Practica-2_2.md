@@ -38,7 +38,7 @@ Para **implementar la práctica 2**, e ir aprendiendo durante el camino, te prop
 
 Haz los ejemplos del 1 al 3 que vimos en la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender **cómo funcionan los formularios**
 
-### Ejercicio 2: Página de Acceso en la tienda
+### Ejercicio 2: Página de Acceso en la tienda (Login)
 
 Añade un **enlace en tu tienda** para que los usuarios puedan acceder (login). Al pinchar sobre ese enlace debe aparecer un **formulario** pidiendo el **nombre del usuario** (por simplicidad en la práctica sólo pedimos el nombre y se deja como mejora el pedir un password). La tienda nos debe responder con una página HTML en la que nos de la **bienvenida** si el usuario introducido se encuentra dentro de la **base de datos** definida en el fichero **tienda.json** hecho en el [ejercicio 2 de la sesión L5](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L5:-Practica-2_1#ejercicio-2-estructura-del-fichero-tiendajson), o una **página de error** indicando que el usuario es desconocido
 
