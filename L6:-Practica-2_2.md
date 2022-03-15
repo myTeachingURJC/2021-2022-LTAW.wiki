@@ -58,7 +58,7 @@ Sube los ficheros a la **carpeta P2** de tus prácticas, ya que serán parte de 
 
 Haz los ejemplos del 4 al 6 que vimos en la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender cómo funcionan las cookies. Las usaremos para la implementación del **Login** y del **carrito de la compra**
 
-### Ejercicio 5: Página de acceso (versión 2)
+### Ejercicio 5: Página de acceso (Login, versión 2)
 
 Modifica la página de acceso del ejercicio 2 para que el servidor añada el campo **user** a la **cookie** del mensaje de respuesta, si el login ha sido correcto (user=nombre-usuario). Si al acceder a esta página de Login el usuario ya estaba dentro, responder con una página indicando que ya ha accedido (Es decir, no debe aparecer el formulario de login)
 
