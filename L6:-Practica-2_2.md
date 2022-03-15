@@ -13,7 +13,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [¡A practicar!](#a-practicar)  
   * [Ejercicio 1: Practicar con formularios](#ejercicio-1-practicar-con-formularios)  
-  * [Ejercicio 2: Página de acceso en la tienda](#ejercicio-2-p%C3%A1gina-de-acceso-en-la-tienda)  
+  * [Ejercicio 2: Página de acceso en la tienda (Login)](#ejercicio-2-p%C3%A1gina-de-acceso-en-la-tienda-login)  
   * [Ejercicio 3: Formulario de compra](#ejercicio-3-formulario-de-compra)  
   * [Ejercicio 4: Practicar con Cookies](#ejercicio-4-practicar-con-cookies)  
   * [Ejercicio 5: Página de acceso (Versión 2)](#ejercicio-5-p%C3%A1gina-de-acceso-versi%C3%B3n-2)  
