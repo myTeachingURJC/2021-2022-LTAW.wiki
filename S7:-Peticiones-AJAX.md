@@ -613,7 +613,7 @@ En esta animación se muestra el funcionamiento. Al final se cierra el servidor 
 
 ### Ejemplo 4: Petición AJAX con paso de parámetros
 
-También podemos pasar parámetros al realizar la petición AJAS. La forma más sencilla es pasarla a través del recurso:
+También podemos pasar parámetros al realizar la petición AJAX. La forma más sencilla es pasarla a través del recurso:
 
 ```js
   //-- Configurar la petición
