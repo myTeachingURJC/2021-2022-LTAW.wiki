@@ -353,7 +353,7 @@ m.onreadystatechange = () => {
 
 El objetivo ahora es conseguir **recibir** ese **array de productos** en un programa javascript que se ejecuta en el **navegador**. Esto lo logramos mediante nuestra primera **petición AJAX**. El array que está en el servidor, queremos que se **transfiera** a un **array en el cliente.**
 
- El javascript cliente se llama desde la **página HTML** principal, y nos lo envía el servidor. Por ello, lo primero es tener un **servidor** capaz de atender la petición de **3 objetos** al menos: la **página principal** HTML (al acceder al recurso /), el **fichero javascript** (que lo pide automáticamente el navegador al leer el HTML) y finalmente los **datos JSON** (recurso /pedidos), que los pide la **aplicación cliente**
+ El javascript cliente se llama desde la **página HTML** principal, y nos lo envía el servidor. Por ello, lo primero es tener un **servidor** capaz de atender la petición de **3 objetos** al menos: la **página principal** HTML (al acceder al recurso /), el **fichero javascript** (que lo pide automáticamente el navegador al leer el HTML) y finalmente los **datos JSON** (recurso /productos), que los pide la **aplicación cliente**
 
 #### El servidor: Ej-03.js
 
@@ -361,7 +361,7 @@ Este es el **servidor** de prueba. Es muy básico y limitado, sólo lo usaremos 
 
 * **recurso** `/`: Página principal. Se lee inicialmente del fichero **Ej-03.html** 
 * **/cliente-2.js**: Programa cliente en javascript que se ejecuta en el navegador. Es el que implementa la petición AJAX al servidor
-* **/pedidos** : devuelve un fichero JSON con el listado de todos los productos de mi base de datos (Se lee del fichero Ej-01.json)
+* **/productos** : devuelve un fichero JSON con el listado de todos los productos de mi base de datos (Se lee del fichero Ej-01.json)
 
 Si se le solicita un recurso que no es ninguno de los anteriores, devuelve una **página de error**, que se carga inicialmente desde el fichero **error_page.html**
 
