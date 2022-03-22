@@ -143,6 +143,7 @@ Tras la instalación, en nuestro directorio de trabajo (npm-test), que inicialme
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S08/Images/npm-07.png)
 
+* **package.json**: Fichero con información sobre nuestro proyecto (Lo editaremos en las siguientes secciones)
 * **package-lock.json**: Describe el árbol de dependencias generado para que en otras máquinas se pueda replicar igual (sin tener que guardar en el repositorio el propio arbol de dependencias)
 
 Ahora que ya está instalado, lo podemos importar en nuestros programas usando `require()`. Vamos a hacer una prueba rápida desde el intérprete de node. Los comandos que vamos a teclear son estos (te los pongo aquí para que puedas hacer copy & paste):
