@@ -28,6 +28,7 @@
   * [Pruebas desde la línea de comandos](#pruebas-desde-la-linea-de-comandos)  
     * [Utilidad wscat](#utilidad-wscat)  
     * [Ejemplo 1: Conexión al Websokect ws://echo.websocket.org](#ejemplo-1-conexi%C3%B3n-al-websocket-wswebsocket-echocom)  
+      * [Nota: Intalación y pruebas en los ordenadores del laboratorio Linux de la URJC](#nota-instalaci%C3%B3n-y-pruebas-en-los-ordenadores-del-laboratorio-linux-de-la-urjc)
     * [Ejemplo 2: Cliente y servidor websocket con wscat](#ejemplo-2-cliente-y-servidor-websocket-con-wscat)  
   * [Probando la API para websockets del W3C](#probando-la-api-para-websockets-del-w3c)  
     * [Ejemplo 3: Servidor Websockets de Eco](#ejemplo-3-servidor-websockets-de-eco)  
