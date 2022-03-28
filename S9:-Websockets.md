@@ -320,6 +320,18 @@ Al ejecutarlo se **conecta al Websocket** y nos permite **enviar** los **mensaje
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S09/Images/Ejemplos-01.png)
 
+##### NOTA: Instalación y pruebas en los ordenadores del laboratorio LINUX de la URJC:
+
+En estos ordenadores **NO TENEMOS** los permisos para instalar los paquetes **globalmente**, por lo que hay que realizar una instalación local:
+
+```
+$ npm install wscat
+```
+
+Y ejecutar fichero `wscat` que se encuentra en el directorio `./node_modules/.bin/`
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S09/Images/Ejemplos-01-bis.png)
+
 #### Ejemplo 2: Cliente y servidor Websocket con wscat
 
 Desde un terminal lazamos un servidor de Websocket, llamando a `wscat` con el parámetro -l y el número de puerto:
