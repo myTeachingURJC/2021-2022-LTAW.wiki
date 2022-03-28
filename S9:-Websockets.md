@@ -179,7 +179,7 @@ Sec-WebSocket-Accept: HSmrc0sMlYUkAGmm5OPpG2HaGWk=
 Sec-WebSocket-Protocol: chat
 ```
 
-El código de respuesta es **101**, que indica que se ha **actualizado** el protocolo a **Websockets**. Es decir, que a partir de ese momento se pueden ya se pueden **intercambiar datos** a través de **Websockets**. En este dibujo se muestra el funcionamiento
+El código de respuesta es **101**, que indica que se ha **actualizado** el protocolo a **Websockets**. Es decir, que a partir de ese momento ya se pueden **intercambiar datos** a través de **Websockets**. En este dibujo se muestra el funcionamiento
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S09/Images/web-sockets-02.svg)
 
