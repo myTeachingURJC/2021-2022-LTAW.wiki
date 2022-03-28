@@ -354,6 +354,20 @@ En este **pantallazo** se muestra toda la sesión de pruebas:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S09/Images/Ejemplos-03.png)
 
+##### NOTA: Pruebas en los ordenadores del laboratorio LINUX de la URJC:
+
+Ejecutar el **servidor** con este comando, en un terminal:
+
+```
+ ./node_modules/.bin/wscat -l 9000
+```
+
+Y en otro terminal el **cliente**:
+
+```
+./node_modules/.bin/wscat --slash -P -c localhost:9000
+```
+
 ### Probando la API para Websockets del W3C
 
 Ahora implementaremos nuestros **propios clientes** y **servidores de websockets** para familiarzarnos con la **API**. Utilizaremos el paquete [websocket](https://www.npmjs.com/package/websocket). Lo primero que hacemos es **instalarlo**:
