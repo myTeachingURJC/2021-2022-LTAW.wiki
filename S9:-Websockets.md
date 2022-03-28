@@ -517,7 +517,7 @@ En esta **animación** lo vemos en funcionamiento
 
 #### Ejemplo 4: Cliente en Node.js (línea de comandos)
 
-Vamos a crear nuestro propio **cliente** en la **línea de comandos** que se conectará al **Servidor de Eco**, utilizando la **API Websocket** estandarizada por el **W3C+*. El módulo websocket de Node tiene varias APIs implementadas. Para usar la del W3C hay que importar el objeto `w3cwebsocket`:
+Vamos a crear nuestro propio **cliente** en la **línea de comandos** que se conectará al **Servidor de Eco**, utilizando la **API Websocket** estandarizada por el **W3C**. El módulo websocket de Node tiene varias APIs implementadas. Para usar la del W3C hay que importar el objeto `w3cwebsocket`:
 
 ```js
 const W3CWebSocket = require('websocket').w3cwebsocket;
