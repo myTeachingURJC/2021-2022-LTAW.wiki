@@ -300,14 +300,14 @@ npm install -g wscat
 Hay que instalarlo con el flag `-g` para que se instale **globalmente** y poder usarlo como cualquier otro comando
 
 
-#### Ejemplo 1: Conexión al websocket ws://echo.websocket.org 
+#### Ejemplo 1: Conexión al websocket ws://websocket-echo.com
 
 Para probar que funciona correctamente el comando `wscat` vamos a conectarnos a este Websocket: `ws://echo.websocket.org`. Es un **servidor de Eco** alojado en la página [WebSocket.org](websocket.org). Todos los datos que reciba los enviará de vuelta. Este tipo de servidores son muy útiles para hacer pruebas
 
 Nos **conectamos** con el siguiente **comando**:
 
 ```
-wscat --slash -P -c ws://echo.websocket.org
+wscat --slash -P -c ws://websocket-echo.com
 ```
 
 Hemos usado los siguientes parámetros:
