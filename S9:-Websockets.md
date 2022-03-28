@@ -219,7 +219,7 @@ ws://subdomain.examnple.com/some-endpoint
 
 La [API de WebSocket](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket) de los clientes está siendo normalizada por el **W3C**. 
 
-Los **navegadores** que implementan *WebSockets** tiene definido el objeto `window.WebSocket` que nos da **acceso a la API**
+Los **navegadores** que implementan **WebSockets** tiene definido el objeto `window.WebSocket` que nos da **acceso a la API**
 
 Para comprobar si el navegador lo tiene implementado usamos este código:
 
