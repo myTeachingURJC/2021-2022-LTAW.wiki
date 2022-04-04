@@ -114,7 +114,7 @@ Electron es un **paquete de Node**, que se instala como cualquier otro paquete u
 npn i electron
 ```
 
-Se nos instalará la **última versión de electron**, que en el momento de hacer esta documentación es la **12.0.6**. Como este mundo avanza muy rápido, en poco tiempo ya habrá otra versión más actualizada
+Se nos instalará la **última versión de electron**, que en el momento de hacer esta documentación es la **18.0.1**. Como este mundo avanza muy rápido, en poco tiempo ya habrá otra versión más actualizada
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S10/Images/electron-03.png)
 
