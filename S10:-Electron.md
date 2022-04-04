@@ -1080,7 +1080,7 @@ Este es el nuevo fichero **package.json**:
         }
     },
     "devDependencies": {
-        "electron": "^12.0.6"
+        "electron": "^18.0.1"
     }
 }
 ```
