@@ -1088,14 +1088,14 @@ Este es el nuevo fichero **package.json**:
 El siguiente paso es instalar `electron-builder` utilizando este comando:
 
 ```
-npm i electron-builder --save-dev  
+npm i electron-builder
 ```
 Al hacerlo, veremos que nos ha metido una entrada nueva en `devDependencies` en el package.json:
 
 ```
 "devDependencies": {
-        "electron": "^12.0.6",
-        "electron-builder": "^22.11.1"
+        "electron": "^18.0.1",
+        "electron-builder": "^22.14.13"
 }
 ```
 
