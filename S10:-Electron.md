@@ -136,7 +136,7 @@ Al realizar la instalación, npm **automáticamente** incluirá la versión de E
 ```
 Npm ha añadido el objeto `"dependencies"` a nuestro package.json de configuración. También se habrá creado el fichero `package-lock.json` que contiene información sobre los paquetes instalados. Esta información NO es para los humanos
 
-La cadena usada para indicar la vesión es: "^12.0.6". Significa que serían válidas cualquier versión de electron iguales o superiores a la `12.0.6`, pero INFERIORES a la `13.0.0`. Puedes encontrar **más información** sobre la **semántica de los números de versión** en [este enlace](https://docs.npmjs.com/cli/v6/using-npm/semver)
+La cadena usada para indicar la vesión es: "^18.0.1". Significa que serían válidas cualquier versión de electron iguales o superiores a la `18.0.1`, pero INFERIORES a la `19.0.0`. Puedes encontrar **más información** sobre la **semántica de los números de versión** en [este enlace](https://docs.npmjs.com/cli/v6/using-npm/semver)
 
 ### Fichero principal. Versión 1
 
