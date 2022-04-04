@@ -77,8 +77,7 @@ Electrón se basa en tres elementos fundamentales:
 En las aplicaciones de Electron tenemos dos tipos de procesos: 
 
 * El **proceso principal**: *main.js*. Es el que toma el control al arrancar la aplicación y lanza los navegadores. Gestiona los procesos renderizadores
-* El **proceso de renderizado** gestiona sólo su página web (y no tiene visibilidad del resto de elementos)
-ue es el que lanza las GUIs como páginas webs en los "navegadores", y los procesos de renderizado (render.js), uno por cada ventana
+* El **proceso de renderizado** gestiona sólo su página web (y no tiene visibilidad del resto de elementos). Se encarga de lanzar las GUIs como páginas webs en los "navegadores", y los procesos de renderizado (render.js), uno por cada ventana
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S10/Images/electron-02.svg)
 
