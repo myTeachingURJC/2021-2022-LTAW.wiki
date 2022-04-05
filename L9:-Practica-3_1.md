@@ -3,7 +3,6 @@
 # Sesión Laboratorio 9: Práctica 3-1
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 27 de Abril de 2021
 * **Objetivos de la sesión**: 
   * Enunciado práctica 3
   * Practicar con websockets usando la biblioteca socket.io
