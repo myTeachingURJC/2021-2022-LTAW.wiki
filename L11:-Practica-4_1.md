@@ -3,7 +3,6 @@
 # Sesión Laboratorio 11: Práctica 4-1
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 11 de Mayo de 2021
 * **Objetivos de la sesión**: 
   * Enunciado práctica 4
   * Practicar con Electron
