@@ -734,10 +734,10 @@ Para trabajar con **Socket.io** tenemos que crear primero el objeto **io**:
 
 ```js
 //-- Importar el módulo socket.io
-const socket = require('socket.io');
+const socketServer = require('socket.io').Server;
 
 //-- Crear el servidor de websockets asociado a un servidor http (previamente creado)
-const io = socket(server);
+const io = new socketServer(server);
 ```
 
 * En el lado del **cliente** (Navegador):
