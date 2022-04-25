@@ -52,9 +52,9 @@
 ## Erasmus
 * Thalía García Pineda
 * Alejandro Fernández Pérez
+* Lucía Mezquita Armero
 
 ## Sin Noticias
-* Lucía Mezquita Armero
 * Lucía Hernanz
 
 # Cursos anteriores
