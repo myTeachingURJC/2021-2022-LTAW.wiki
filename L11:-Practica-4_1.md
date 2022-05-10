@@ -24,7 +24,6 @@
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
-* [Prueba](#arquitectura)
 
 ## Introducción
 
