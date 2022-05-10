@@ -24,6 +24,7 @@
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
+* [Test](#resumen-de-tareas-a-realizar)
 
 ## Introducción
 
