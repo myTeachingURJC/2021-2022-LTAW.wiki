@@ -50,7 +50,6 @@
 * [Juan Jose Sanchez Maroto](https://github.com/jjmaroto)  
 * [Nirtika Kandel](https://github.com/nirtika)  
 * [Sergio Martin Corchon](https://github.com/sergiomc95)  
-
 * [Roberto Ramos Castro](https://github.com/Rober2017urjc) (Retraso de 6 días)  
 
 ## Erasmus
