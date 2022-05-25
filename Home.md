@@ -36,6 +36,8 @@
 18. Thalía García Pineda (ERASMUS)
 19. [Alberto García Zafra](https://github.com/perto97)  
 20. [Javier Gonzalo Álvarez](https://github.com/jgozalox)  
+21. [Alisson Josehp Guanga Olalla](https://github.com/alisson-go)  
+22. Lucía Hernanz (Sin noticias)  
 ----
 * [Estefanía Portillo Castro](https://github.com/EstefaniaP)  
 * [Ana Villaneva Ortiz](https://github.com/anavillanuevaurjc)  
@@ -45,7 +47,6 @@
 * [Hanae Igalla El Youssfi](https://github.com/hanaiga)  
 * [Gerardo Romero Mendoza](https://github.com/Gerardo-Romero)  
 * [Paula Sepúlveda Membrilla](https://github.com/paulasm13)  
-* [Alisson Josehp Guanga Olalla](https://github.com/alisson-go)
 * [Lourdes Lozano](https://github.com/LourdesLozano)  
 * [Juan Jose Sanchez Maroto](https://github.com/jjmaroto)  
 * [Nirtika Kandel](https://github.com/nirtika)  
@@ -58,7 +59,7 @@
 * Lucía Mezquita Armero
 
 ## Sin Noticias
-* Lucía Hernanz
+* 
 
 # Cursos anteriores
 
