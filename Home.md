@@ -20,6 +20,7 @@
 * [Noelia Arroyo Castaño](https://github.com/narroyoc96)  
 * [Adrián Barahona Cáceres](https://github.com/adri7bara)
 * [Jorge Barrado Vicente](https://github.com/jorgebarrado)  
+* [Jose Antonio Bejarano Sigüenza](https://github.com/jabejarano)  
 ----
 * [Cristina Delgado Huertas](https://github.com/cdelgadoh)  
 * [Javier Gabari Uriz](https://github.com/jgabari)  
@@ -37,7 +38,6 @@
 * [Hanae Igalla El Youssfi](https://github.com/hanaiga)  
 * [Gerardo Romero Mendoza](https://github.com/Gerardo-Romero)  
 * [Alberto García Zafra](https://github.com/perto97)  
-* [Jose Antonio Bejarano Sigüenza](https://github.com/jabejarano)  
 * [Paula Sepúlveda Membrilla](https://github.com/paulasm13)  
 * [Alisson Josehp Guanga Olalla](https://github.com/alisson-go)
 * [Lourdes Lozano](https://github.com/LourdesLozano)  
