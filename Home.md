@@ -26,33 +26,36 @@
 8. [Borja Carretero Oliva](https://github.com/Borjatis)  
 9. [Víctor Correa Ruiz](https://github.com/victor4correa)  (No entrega prácticas en Mayo)  
 10. [Cristina Delgado Huertas](https://github.com/cdelgadoh)  
+11. [Alvaro Delgado Monteagudo](https://github.com/TheChupacabras)
+12. [Oscar Esteban Olmo](https://github.com/oscar-esteban)  
+13. Alejandro Fernández Pérez (ERASMUS)
+14. [Sara Fernández](https://github.com/saraft31)  
+15. [Javier Gabari Uriz](https://github.com/jgabari) 
+16. [Raquel Galán Montes](https://github.com/raquelgalan)  
+17. [Alvaro García Munera](https://github.com/alvarogmunera)  
+18. Thalía García Pineda (ERASMUS)
+19. [Alberto García Zafra](https://github.com/perto97)  
+20. [Javier Gonzalo Álvarez](https://github.com/jgozalox)  
 ----
-* [Javier Gabari Uriz](https://github.com/jgabari)  
-* [Raquel Galán Montes](https://github.com/raquelgalan)  
-* [Oscar Esteban Olmo](https://github.com/oscar-esteban)  
 * [Estefanía Portillo Castro](https://github.com/EstefaniaP)  
 * [Ana Villaneva Ortiz](https://github.com/anavillanuevaurjc)  
 * [Alberto Iglesias Delgado](https://github.com/aiglesiasd)  
 * [Anaïs Torres Martínez](https://github.com/Sianats)  
 * [Iván Perez Lorenzo](https://github.com/iperezl2017)  
-* [Sara Fernández](https://github.com/saraft31)  
-* [Javier Gonzalo Álvarez](https://github.com/jgozalox)  
 * [Hanae Igalla El Youssfi](https://github.com/hanaiga)  
 * [Gerardo Romero Mendoza](https://github.com/Gerardo-Romero)  
-* [Alberto García Zafra](https://github.com/perto97)  
 * [Paula Sepúlveda Membrilla](https://github.com/paulasm13)  
 * [Alisson Josehp Guanga Olalla](https://github.com/alisson-go)
 * [Lourdes Lozano](https://github.com/LourdesLozano)  
 * [Juan Jose Sanchez Maroto](https://github.com/jjmaroto)  
 * [Nirtika Kandel](https://github.com/nirtika)  
 * [Sergio Martin Corchon](https://github.com/sergiomc95)  
-* [Alvaro García Munera](https://github.com/alvarogmunera)  
-* [Alvaro Delgado Monteagudo](https://github.com/TheChupacabras)
+
 * [Roberto Ramos Castro](https://github.com/Rober2017urjc) (Retraso de 6 días)  
 
 ## Erasmus
-* Thalía García Pineda
-* Alejandro Fernández Pérez
+* 
+
 * Lucía Mezquita Armero
 
 ## Sin Noticias
