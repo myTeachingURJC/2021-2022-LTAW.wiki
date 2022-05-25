@@ -46,7 +46,7 @@
 * [Alvaro García Munera](https://github.com/alvarogmunera)  
 * [Jose Manuel Bonoko](https://github.com/JoseBonoko)
 * [Alvaro Delgado Monteagudo](https://github.com/TheChupacabras) (Retraso de 1 día)
-* [Víctor Correa Ruiz](https://github.com/victor4correa)  (Retraso de 6 días. No cumple especificaciones de envío)  
+* [Víctor Correa Ruiz](https://github.com/victor4correa)  (No entrega prácticas en Mayo)  
 * [Roberto Ramos Castro](https://github.com/Rober2017urjc) (Retraso de 6 días)  
 
 ## Erasmus
