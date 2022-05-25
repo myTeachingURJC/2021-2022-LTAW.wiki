@@ -16,11 +16,11 @@
 
 # Estudiantes
 
-* [Christian Abad González](https://github.com/ChristianAbadGonzalez)  
-* [Noelia Arroyo Castaño](https://github.com/narroyoc96)  
-* [Adrián Barahona Cáceres](https://github.com/adri7bara)
-* [Jorge Barrado Vicente](https://github.com/jorgebarrado)  
-* [Jose Antonio Bejarano Sigüenza](https://github.com/jabejarano)  
+1. [Christian Abad González](https://github.com/ChristianAbadGonzalez)  
+2. [Noelia Arroyo Castaño](https://github.com/narroyoc96)  
+3. [Adrián Barahona Cáceres](https://github.com/adri7bara)
+4. [Jorge Barrado Vicente](https://github.com/jorgebarrado)  
+5. [Jose Antonio Bejarano Sigüenza](https://github.com/jabejarano)  
 ----
 * [Cristina Delgado Huertas](https://github.com/cdelgadoh)  
 * [Javier Gabari Uriz](https://github.com/jgabari)  
