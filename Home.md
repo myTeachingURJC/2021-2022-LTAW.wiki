@@ -38,28 +38,20 @@
 20. [Javier Gonzalo Álvarez](https://github.com/jgozalox)  
 21. [Alisson Josehp Guanga Olalla](https://github.com/alisson-go)  
 22. Lucía Hernanz (Sin noticias)  
-----
-* [Estefanía Portillo Castro](https://github.com/EstefaniaP)  
-* [Ana Villaneva Ortiz](https://github.com/anavillanuevaurjc)  
-* [Alberto Iglesias Delgado](https://github.com/aiglesiasd)  
-* [Anaïs Torres Martínez](https://github.com/Sianats)  
-* [Iván Perez Lorenzo](https://github.com/iperezl2017)  
-* [Hanae Igalla El Youssfi](https://github.com/hanaiga)  
-* [Gerardo Romero Mendoza](https://github.com/Gerardo-Romero)  
-* [Paula Sepúlveda Membrilla](https://github.com/paulasm13)  
-* [Lourdes Lozano](https://github.com/LourdesLozano)  
-* [Juan Jose Sanchez Maroto](https://github.com/jjmaroto)  
-* [Nirtika Kandel](https://github.com/nirtika)  
-* [Sergio Martin Corchon](https://github.com/sergiomc95)  
-* [Roberto Ramos Castro](https://github.com/Rober2017urjc) (Retraso de 6 días)  
-
-## Erasmus
-* 
-
-* Lucía Mezquita Armero
-
-## Sin Noticias
-* 
+23. [Hanae Igalla El Youssfi](https://github.com/hanaiga)  
+24. [Alberto Iglesias Delgado](https://github.com/aiglesiasd)  
+25. [Nirtika Kandel](https://github.com/nirtika)  
+26. [Lourdes Lozano](https://github.com/LourdesLozano)  
+27. [Sergio Martin Corchon](https://github.com/sergiomc95)  
+28. Lucía Mezquita Armero (ERASMUS)
+29. [Iván Perez Lorenzo](https://github.com/iperezl2017)  
+30. [Estefanía Portillo Castro](https://github.com/EstefaniaP)
+31. [Roberto Ramos Castro](https://github.com/Rober2017urjc) 
+32. [Gerardo Romero Mendoza](https://github.com/Gerardo-Romero)  
+33. [Juan Jose Sanchez Maroto](https://github.com/jjmaroto)  (NO ENTREGADO)
+34. [Paula Sepúlveda Membrilla](https://github.com/paulasm13)  
+35. [Anaïs Torres Martínez](https://github.com/Sianats) 
+36. [Ana Villaneva Ortiz](https://github.com/anavillanuevaurjc)  
 
 # Cursos anteriores
 
