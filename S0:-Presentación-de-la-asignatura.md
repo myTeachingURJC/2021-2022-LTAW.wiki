@@ -73,7 +73,7 @@ Las sesiones de Laboratorio comienzan por la letra **L**. Esto es lo que haremos
 * **Prácitca 1**: Tienda básica con Nodejs. Haremos nuestro primer servidor web básico, utilizando Nodejs. La temática será **Una tienda**
   * **L3**: Puesta en marcha
   * **L4**: Módulos
-* **Práctica 2*: Tienda mejorada. Añadiremos mejoras a nuestra tienda, para entender los mecanismos subyacentes
+* **Práctica 2**: Tienda mejorada. Añadiremos mejoras a nuestra tienda, para entender los mecanismos subyacentes
   * **L5**: Datos de la tienda y JSON
   * **L6**: Login, carrito, pedidos
   * **L7**: Búsquedas
